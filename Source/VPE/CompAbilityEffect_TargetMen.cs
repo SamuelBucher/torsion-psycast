@@ -1,7 +1,7 @@
 ﻿using RimWorld;
 using System.Collections.Generic;
 using Verse;
-using VFECore.Abilities;
+using VEF.Abilities;
 
 namespace TorsionPsycast
 {
@@ -9,7 +9,7 @@ namespace TorsionPsycast
     {
         public List<ThingDef> excludeRaces;
 
-        public override bool ValidateTarget(LocalTargetInfo target, VFECore.Abilities.Ability ability, bool throwMessages = true)
+        public override bool ValidateTarget(LocalTargetInfo target, VEF.Abilities.Ability ability, bool throwMessages = true)
         {
             if (!base.ValidateTarget(target, ability))
                 return false;

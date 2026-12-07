@@ -57,6 +57,28 @@
 					<li MayRequire="ludeon.rimworld.ideology">Dryad_Carrier</li>
 					<li MayRequire="ludeon.rimworld.ideology">Dryad_Clawer</li>
 					<li MayRequire="ludeon.rimworld.ideology">Dryad_Barkskin</li>
+					<li MayRequire="ludeon.rimworld.odyssey">HiveQueen</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Locust</li>
+					<li MayRequire="ludeon.rimworld.odyssey">MonitorLizard</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Alligator</li>
+					<li MayRequire="ludeon.rimworld.odyssey">ColossusToad</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Macaw</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Crow</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Vulture</li>
+					<li MayRequire="ludeon.rimworld.odyssey">SeaTurtle</li>
+					<li MayRequire="ludeon.rimworld.odyssey">StoneCrab</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Bullfrog</li>
+					<li MayRequire="ludeon.rimworld.odyssey">LavaSnail</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Sparrow</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Bluebird</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Quail</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Flamingo</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Heron</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Swan</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Peacock</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Penguin</li>
+					<li MayRequire="ludeon.rimworld.odyssey">HermitCrab</li>
+					<li MayRequire="ludeon.rimworld.odyssey">Larva</li>
 				</excludeRaces>
 			</li>
 		</comps>
